@@ -1,0 +1,6 @@
+data/
+nets/
+results/
+__pycache__/
+*.pyc
+.venv/
